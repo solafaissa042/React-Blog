@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "checked": false,
+      "item": "anything1"
+    },
+    {
+      "id": "2",
+      "checked": false,
+      "item": "anything2"
+    },
+    {
+      "id": "3",
+      "checked": false,
+      "item": "anything3"
+    }
+  ]
+}
